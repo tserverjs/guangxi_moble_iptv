@@ -1,0 +1,50 @@
+name: Update Guangxi IPTV m3u
+
+on:
+  schedule:
+    # 每天 08:00 UTC = 北京时间 16:00
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan-and-generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Scan channel IDs
+        run: bash scripts/scan.sh 3221225600 3221227000 ok_ids.txt
+
+      - name: Generate m3u
+        run: python3 scripts/gen_m3u.py ok_ids.txt channel_names.json guangxi_mobile_iptv.m3u
+
+      - name: Show summary
+        run: |
+          echo "channels: $(wc -l < ok_ids.txt)"
+          head -6 guangxi_mobile_iptv.m3u
+
+      - name: Commit & push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ok_ids.txt guangxi_mobile_iptv.m3u
+          if git diff --staged --quiet; then
+            echo "no changes, skipping commit"
+          else
+            git commit -m "auto: refresh guangxi iptv m3u ($(date -u +%F))"
+            git push
+          fi
+
+      - name: Publish m3u as release asset (optional)
+        run: |
+          # 可选：把最新 m3u 作为 release 附件，方便外网下载
+          VER="v$(date -u +%Y%m%d)"
+          gh release delete "$VER" --force >/dev/null 2>&1 || true
+          gh release create "$VER" guangxi_mobile_iptv.m3u \
+            --title "Guangxi mobile IPTV m3u $(date -u +%F)" \
+            --latest=false || true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
