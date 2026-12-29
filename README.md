@@ -15,7 +15,7 @@
 - `scripts/scan.sh` — 扫描有效频道 ID
 - `scripts/capture.sh` — 抓取每个频道的两帧画面
 - `scripts/ocr_channels.py` — OCR 识别台标、更新 `channel_names.json`
-- `scripts/gen_m3u.py` — 根据 ID 列表和名称映射生成 m3u
+- `scripts/gen_m3u.py` — 根据 ID 列表和名称映射生成 m3u（央视按 1~17 顺序、CCTV-5+ 紧跟 CCTV-5，之后按常规顺序排列卫视，再排其他频道）
 - `.github/workflows/update-m3u.yml` — 定时/手动/推送触发的 Actions 工作流
 
 ## 手动触发
