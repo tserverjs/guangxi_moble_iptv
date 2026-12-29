@@ -12,16 +12,17 @@
 - `guangxi_mobile_iptv.m3u` — 最新直播合集（可直接喂给 VLC / Kodi / IPTV 播放器）
 - `ok_ids.txt` — 当前有效的频道 ID 列表
 - `channel_names.json` — 频道 ID -> 名称 映射（人工维护的条目不会被 OCR 覆盖；未识别的以 `频道_<ID>` 命名）
-- `scripts/scan.sh` — 扫描有效频道 ID
+- `scripts/scan.py` — 异步扫描有效频道 ID（默认扫描 `3221220000-3221228000`，实测有效 ID 集中在 `3221225645-3221226725`）
+- `scripts/scan.sh` — 旧的 bash 扫描脚本（可留作手动小范围探测）
 - `scripts/capture.sh` — 抓取每个频道的两帧画面
 - `scripts/ocr_channels.py` — OCR 识别台标、更新 `channel_names.json`
-- `scripts/gen_m3u.py` — 根据 ID 列表和名称映射生成 m3u（央视按 1~17 顺序、CCTV-5+ 紧跟 CCTV-5，之后按常规顺序排列卫视，再排其他频道）
+- `scripts/gen_m3u.py` — 根据 ID 列表和名称映射生成 m3u：通过 `group-title` 分为 央视 / 卫视 / 地方频道 / 其他频道 / 未分类，并按 央视(1~17，5+ 紧跟 5) → 卫视(常规顺序) → 地方 → 其他 → 未分类 排序
 - `.github/workflows/update-m3u.yml` — 定时/手动/推送触发的 Actions 工作流
 
 ## 手动触发
 仓库 Actions 页面点 "Run workflow"，或本地：
 ```bash
-bash scripts/scan.sh 3221225600 3221227000 ok_ids.txt
+python3 scripts/scan.py 3221220000 3221228000 ok_ids.txt 128
 bash scripts/capture.sh ok_ids.txt /tmp/frames 8
 python3 scripts/ocr_channels.py --ids ok_ids.txt --frames /tmp/frames \
   --names channel_names.json --raw ocr_raw.json --workers 4

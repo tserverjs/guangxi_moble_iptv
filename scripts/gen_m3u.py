@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """读取 ok_ids.txt 与 channel_names.json，生成 guangxi_mobile_iptv.m3u。
 
+分组: 央视 / 卫视 / 地方频道 / 其他频道 / 未分类（通过 group-title 写入 m3u）。
 排序: 央视(CCTV-1..17，CCTV-5+ 紧跟 CCTV-5，4K/8K 在最后) -> 卫视(按常规顺序)
-      -> 其他已命名频道 -> 未命名频道(按频道 ID)。
+      -> 地方频道 -> 其他频道 -> 未分类（组内按频道 ID）。
 """
 import json
 import re
@@ -28,28 +29,55 @@ SATELLITE_ORDER = [
 SATELLITE_RANK = {name: idx for idx, name in enumerate(SATELLITE_ORDER)}
 CCTV_RE = re.compile(r"^cctv[- ]?(\d{1,2})\s*(\+)?$", re.I)
 
+LOCAL_CHANNELS = {
+    "广西新闻", "广西都市", "广西影视", "广西综艺体育", "广西综艺旅游",
+    "广西公共", "广西科教", "广西移动", "广西乐思购",
+    "南宁新闻综合", "南宁影视娱乐", "南宁文旅生活",
+    "钦州综合", "崇左综合", "贺州综合", "百色综合", "来宾综合", "玉林新闻综合",
+    "新闻综合", "科教", "科教旅游", "科教生活", "教育生活",
+    "广东珠江", "纪实科教", "卡酷少儿", "金鹰卡通", "金鹰纪实",
+    "嘉佳卡通", "优漫卡通",
+}
+GROUP_ORDER = ["央视", "卫视", "地方频道", "其他频道", "未分类"]
+GROUP_RANK = {g: i for i, g in enumerate(GROUP_ORDER)}
+
+
+def group_of(name):
+    up = name.upper()
+    if up.startswith("CCTV") or up.startswith("CGTN"):
+        return "央视"
+    if "卫视" in name:
+        return "卫视"
+    if name.startswith("频道_"):
+        return "未分类"
+    if name in LOCAL_CHANNELS:
+        return "地方频道"
+    return "其他频道"
+
 
 def sort_key(item):
     cid, name = item
     cid_int = int(cid)
+    g = group_of(name)
+    grank = GROUP_RANK[g]
     m = CCTV_RE.match(name)
     if m:
         num = int(m.group(1))
         plus = 1 if m.group(2) else 0
-        return (0, num, plus, cid_int)
+        return (grank, (num, plus), cid_int)
     if name == "CCTV-4K":
-        return (0, 100, 0, cid_int)
+        return (grank, (100, 0), cid_int)
     if name == "CCTV-8K":
-        return (0, 101, 0, cid_int)
+        return (grank, (101, 0), cid_int)
     if name.upper().startswith("CCTV"):
-        return (0, 99, 0, cid_int)
+        return (grank, (99, 0), cid_int)
+    if name.upper().startswith("CGTN"):
+        return (grank, (200, 0), cid_int)
     if name in SATELLITE_RANK:
-        return (1, SATELLITE_RANK[name], 0, cid_int)
+        return (grank, (SATELLITE_RANK[name], 0), cid_int)
     if name.endswith("卫视"):
-        return (1, 10000, 0, cid_int)
-    if not name.startswith("频道_"):
-        return (2, 0, 0, cid_int)
-    return (3, 0, 0, cid_int)
+        return (grank, (10000, 0), cid_int)
+    return (grank, (0, 0), cid_int)
 
 
 def main():
@@ -67,7 +95,7 @@ def main():
     with open(out_file, "w") as f:
         f.write("#EXTM3U\n")
         for s, nm in items:
-            f.write(f"#EXTINF:-1,{nm}\n")
+            f.write(f'#EXTINF:-1 group-title="{group_of(nm)}",{nm}\n')
             f.write(f"{BASE}/{s}/index.m3u8{Q}\n")
     print(f"wrote {out_file} with {len(items)} channels", file=sys.stderr)
 

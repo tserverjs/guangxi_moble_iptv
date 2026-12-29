@@ -32,12 +32,14 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg libgl1 libglib2.0-0
           python3 -m pip install --upgrade pip
-          pip install rapidocr_onnxruntime onnxruntime
+          pip install rapidocr_onnxruntime onnxruntime aiohttp
 
       - name: Scan channel IDs (keep previous list if scan fails)
         run: |
-          bash scripts/scan.sh 3221225600 3221227000 ok_ids.new
-          if [ "$(wc -l < ok_ids.new)" -ge 20 ]; then
+          if ! python3 scripts/scan.py 3221220000 3221228000 ok_ids.new 128; then
+            echo "::warning::CDN unreachable or scan failed, keep previous ok_ids.txt"
+            rm -f ok_ids.new
+          elif [ "$(wc -l < ok_ids.new)" -ge 20 ]; then
             mv ok_ids.new ok_ids.txt
             echo "scan ok: $(wc -l < ok_ids.txt) ids"
           else

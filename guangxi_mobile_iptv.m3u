@@ -1,547 +1,547 @@
 #EXTM3U
-#EXTINF:-1,CCTV-1
+#EXTINF:-1 group-title="央视",CCTV-1
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225654/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-1
+#EXTINF:-1 group-title="央视",CCTV-1
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225934/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-1
+#EXTINF:-1 group-title="央视",CCTV-1
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226355/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-2
+#EXTINF:-1 group-title="央视",CCTV-2
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225657/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-2
+#EXTINF:-1 group-title="央视",CCTV-2
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225948/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-2
+#EXTINF:-1 group-title="央视",CCTV-2
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226360/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-3
+#EXTINF:-1 group-title="央视",CCTV-3
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225713/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-3
+#EXTINF:-1 group-title="央视",CCTV-3
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225916/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-3
+#EXTINF:-1 group-title="央视",CCTV-3
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226358/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-4
+#EXTINF:-1 group-title="央视",CCTV-4
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225761/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-4
+#EXTINF:-1 group-title="央视",CCTV-4
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225922/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-4
+#EXTINF:-1 group-title="央视",CCTV-4
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226361/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-5
+#EXTINF:-1 group-title="央视",CCTV-5
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225660/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-5
+#EXTINF:-1 group-title="央视",CCTV-5
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225801/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-5
+#EXTINF:-1 group-title="央视",CCTV-5
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225925/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-5
+#EXTINF:-1 group-title="央视",CCTV-5
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226359/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-5+
+#EXTINF:-1 group-title="央视",CCTV-5+
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225712/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-5+
+#EXTINF:-1 group-title="央视",CCTV-5+
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225998/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-5+
+#EXTINF:-1 group-title="央视",CCTV-5+
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226363/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-6
+#EXTINF:-1 group-title="央视",CCTV-6
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225715/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-6
+#EXTINF:-1 group-title="央视",CCTV-6
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225936/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-6
+#EXTINF:-1 group-title="央视",CCTV-6
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226366/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-7
+#EXTINF:-1 group-title="央视",CCTV-7
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225700/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-7
+#EXTINF:-1 group-title="央视",CCTV-7
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225892/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-7
+#EXTINF:-1 group-title="央视",CCTV-7
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226364/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-8
+#EXTINF:-1 group-title="央视",CCTV-8
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225716/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-8
+#EXTINF:-1 group-title="央视",CCTV-8
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226001/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-8
+#EXTINF:-1 group-title="央视",CCTV-8
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226362/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-9
+#EXTINF:-1 group-title="央视",CCTV-9
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225663/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-9
+#EXTINF:-1 group-title="央视",CCTV-9
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225939/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-9
+#EXTINF:-1 group-title="央视",CCTV-9
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226365/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-10
+#EXTINF:-1 group-title="央视",CCTV-10
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225704/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-10
+#EXTINF:-1 group-title="央视",CCTV-10
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226004/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-10
+#EXTINF:-1 group-title="央视",CCTV-10
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226369/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-11
+#EXTINF:-1 group-title="央视",CCTV-11
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225739/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-11
+#EXTINF:-1 group-title="央视",CCTV-11
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225895/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-11
+#EXTINF:-1 group-title="央视",CCTV-11
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226367/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-12
+#EXTINF:-1 group-title="央视",CCTV-12
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225645/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-12
+#EXTINF:-1 group-title="央视",CCTV-12
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226013/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-12
+#EXTINF:-1 group-title="央视",CCTV-12
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226370/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-13
+#EXTINF:-1 group-title="央视",CCTV-13
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225742/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-13
+#EXTINF:-1 group-title="央视",CCTV-13
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226046/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-13
+#EXTINF:-1 group-title="央视",CCTV-13
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226368/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-14
+#EXTINF:-1 group-title="央视",CCTV-14
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225648/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-14
+#EXTINF:-1 group-title="央视",CCTV-14
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225901/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-14
+#EXTINF:-1 group-title="央视",CCTV-14
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226372/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-15
+#EXTINF:-1 group-title="央视",CCTV-15
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225693/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-15
+#EXTINF:-1 group-title="央视",CCTV-15
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225945/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-15
+#EXTINF:-1 group-title="央视",CCTV-15
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226375/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-16
+#EXTINF:-1 group-title="央视",CCTV-16
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225937/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-16
+#EXTINF:-1 group-title="央视",CCTV-16
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225956/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-16
+#EXTINF:-1 group-title="央视",CCTV-16
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226373/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-16
+#EXTINF:-1 group-title="央视",CCTV-16
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226690/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-17
+#EXTINF:-1 group-title="央视",CCTV-17
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225766/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-17
+#EXTINF:-1 group-title="央视",CCTV-17
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225910/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-17
+#EXTINF:-1 group-title="央视",CCTV-17
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226371/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CCTV-4K
+#EXTINF:-1 group-title="央视",CCTV-4K
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226689/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,北京卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225651/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,北京卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225889/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,北京卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226333/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,北京卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226376/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,北京卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226435/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,北京卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226438/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,天津卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225675/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,天津卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226022/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,天津卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226399/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,河北卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225773/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,河北卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226387/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,山西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225785/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,山西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226398/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,内蒙古卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225751/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,内蒙古卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226429/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,辽宁卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225779/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,辽宁卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226007/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,辽宁卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226393/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,吉林卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225678/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,吉林卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226389/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,江苏卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225722/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,江苏卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226025/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,江苏卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226391/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,江苏卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226465/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,江苏卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226468/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,浙江卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225731/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,浙江卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225928/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,浙江卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226395/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,安徽卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225701/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,安徽卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225886/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,安徽卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226378/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,东南卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225904/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,东南卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226381/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,江西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225957/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,江西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226394/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,山东卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225672/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,山东卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226010/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,山东卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226396/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,河南卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225806/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,河南卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226383/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,湖北卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225721/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,湖北卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225954/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,湖北卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226386/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广东卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225666/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广东卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225913/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广东卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226382/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广东卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226707/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225767/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225872/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225894/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225938/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225941/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225944/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225953/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225976/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225984/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225986/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225987/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226052/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226374/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,海南卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225752/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,海南卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226385/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,重庆卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225745/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,重庆卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225898/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,重庆卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226403/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,四川卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225757/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,四川卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226392/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,贵州卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225770/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,贵州卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226384/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,云南卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225794/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,西藏卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225800/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,西藏卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225828/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,西藏卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226416/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,陕西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225754/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,陕西卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226400/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,甘肃卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225764/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,甘肃卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226380/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,青海卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225705/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,青海卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226402/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,宁夏卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225782/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,宁夏卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226413/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,新疆卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225788/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,新疆卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226426/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,深圳卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225725/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,深圳卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225951/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,深圳卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226379/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,厦门卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225823/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,厦门卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226412/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,延边卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226273/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,康巴卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226270/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,安多卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226271/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,兵团卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225795/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,兵团卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226423/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,三沙卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226405/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,山东教育卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226415/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,大湾区卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225748/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,大湾区卫视
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226421/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,凤凰卫视香港台
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226321/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,怡伴健康
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225684/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,金鹰纪实
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225699/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,金鹰卡通
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225702/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,黑莓动画
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225710/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广东珠江
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225717/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CETV-4
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225723/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,精品体育
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225724/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,卡酷少儿
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225730/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CETV-1
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225776/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,优漫卡通
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225791/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,嘉佳卡通
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225797/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CGTN
+#EXTINF:-1 group-title="央视",CGTN
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225816/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CGTN俄语
+#EXTINF:-1 group-title="央视",CGTN俄语
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225825/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,高尔夫网球
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225884/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,睛彩篮球
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225961/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,睛彩竞技
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225972/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,纪实科教
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225995/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,欢乐剧场
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226049/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,睛彩青少
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226055/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,睛彩广场舞
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226326/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西都市
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226335/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西综艺体育
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226336/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,南宁影视娱乐
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226337/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西移动
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226338/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,科教旅游
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226339/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,南宁新闻综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226341/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,新闻综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226343/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,南宁文旅生活
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226344/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,新闻综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226345/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,新闻综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226346/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,钦州综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226347/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,新闻综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226348/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,新闻综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226349/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,新闻综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226350/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,崇左综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226351/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,贺州综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226352/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,百色综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226353/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,玉林新闻综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226354/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,新闻综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226356/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,来宾综合
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226357/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,金鹰卡通
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226404/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,金鹰纪实
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226406/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西新闻
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226407/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西综艺旅游
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226409/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,纪实科教
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226410/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CETV-1
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226411/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CETV-4
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226414/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CGTN
+#EXTINF:-1 group-title="央视",CGTN
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226417/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,广西乐思购
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226420/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,科教生活
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226424/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,优购物
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226425/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,嘉佳卡通
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226428/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CGTN纪录
+#EXTINF:-1 group-title="央视",CGTN纪录
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226430/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,科教
+#EXTINF:-1 group-title="卫视",北京卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225651/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",北京卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225889/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",北京卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226333/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",北京卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226376/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",北京卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226435/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",北京卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226438/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",天津卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225675/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",天津卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226022/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",天津卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226399/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",河北卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225773/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",河北卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226387/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",山西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225785/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",山西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226398/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",内蒙古卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225751/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",内蒙古卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226429/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",辽宁卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225779/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",辽宁卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226007/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",辽宁卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226393/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",吉林卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225678/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",吉林卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226389/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",江苏卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225722/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",江苏卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226025/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",江苏卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226391/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",江苏卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226465/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",江苏卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226468/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",浙江卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225731/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",浙江卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225928/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",浙江卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226395/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",安徽卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225701/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",安徽卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225886/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",安徽卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226378/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",东南卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225904/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",东南卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226381/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",江西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225957/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",江西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226394/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",山东卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225672/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",山东卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226010/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",山东卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226396/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",河南卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225806/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",河南卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226383/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",湖北卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225721/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",湖北卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225954/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",湖北卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226386/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广东卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225666/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广东卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225913/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广东卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226382/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广东卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226707/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225767/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225872/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225894/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225938/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225941/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225944/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225953/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225976/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225984/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225986/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225987/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226052/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",广西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226374/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",海南卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225752/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",海南卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226385/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",重庆卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225745/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",重庆卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225898/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",重庆卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226403/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",四川卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225757/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",四川卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226392/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",贵州卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225770/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",贵州卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226384/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",云南卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225794/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",西藏卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225800/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",西藏卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225828/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",西藏卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226416/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",陕西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225754/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",陕西卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226400/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",甘肃卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225764/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",甘肃卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226380/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",青海卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225705/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",青海卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226402/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",宁夏卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225782/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",宁夏卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226413/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",新疆卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225788/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",新疆卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226426/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",深圳卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225725/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",深圳卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225951/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",深圳卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226379/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",厦门卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225823/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",厦门卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226412/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",延边卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226273/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",康巴卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226270/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",安多卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226271/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",兵团卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225795/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",兵团卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226423/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",三沙卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226405/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",山东教育卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226415/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",大湾区卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225748/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",大湾区卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226421/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",凤凰卫视香港台
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226321/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",金鹰纪实
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225699/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",金鹰卡通
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225702/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",广东珠江
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225717/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",卡酷少儿
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225730/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",优漫卡通
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225791/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",嘉佳卡通
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225797/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",纪实科教
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225995/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",广西都市
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226335/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",广西综艺体育
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226336/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",南宁影视娱乐
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226337/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",广西移动
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226338/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",科教旅游
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226339/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",南宁新闻综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226341/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",新闻综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226343/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",南宁文旅生活
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226344/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",新闻综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226345/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",新闻综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226346/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",钦州综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226347/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",新闻综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226348/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",新闻综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226349/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",新闻综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226350/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",崇左综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226351/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",贺州综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226352/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",百色综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226353/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",玉林新闻综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226354/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",新闻综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226356/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",来宾综合
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226357/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",金鹰卡通
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226404/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",金鹰纪实
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226406/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",广西新闻
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226407/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",广西综艺旅游
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226409/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",纪实科教
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226410/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",广西乐思购
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226420/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",科教生活
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226424/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",嘉佳卡通
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226428/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="地方频道",科教
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226431/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,CETV-2
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226432/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,科教
+#EXTINF:-1 group-title="地方频道",科教
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226434/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,卡酷少儿
+#EXTINF:-1 group-title="地方频道",卡酷少儿
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226440/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,中国天气
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226443/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,教育生活
+#EXTINF:-1 group-title="地方频道",教育生活
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226444/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,家有购物
+#EXTINF:-1 group-title="其他频道",怡伴健康
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225684/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",黑莓动画
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225710/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",CETV-4
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225723/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",精品体育
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225724/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",CETV-1
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225776/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",高尔夫网球
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225884/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",睛彩篮球
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225961/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",睛彩竞技
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225972/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",欢乐剧场
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226049/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",睛彩青少
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226055/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",睛彩广场舞
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226326/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",CETV-1
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226411/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",CETV-4
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226414/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",优购物
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226425/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",CETV-2
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226432/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",中国天气
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226443/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="其他频道",家有购物
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226446/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225687
+#EXTINF:-1 group-title="未分类",频道_3221225687
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225687/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225707
+#EXTINF:-1 group-title="未分类",频道_3221225707
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225707/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225708
+#EXTINF:-1 group-title="未分类",频道_3221225708
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225708/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225718
+#EXTINF:-1 group-title="未分类",频道_3221225718
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225718/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225719
+#EXTINF:-1 group-title="未分类",频道_3221225719
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225719/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225734
+#EXTINF:-1 group-title="未分类",频道_3221225734
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225734/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225749
+#EXTINF:-1 group-title="未分类",频道_3221225749
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225749/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225760
+#EXTINF:-1 group-title="未分类",频道_3221225760
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225760/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225771
+#EXTINF:-1 group-title="未分类",频道_3221225771
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225771/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225774
+#EXTINF:-1 group-title="未分类",频道_3221225774
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225774/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225777
+#EXTINF:-1 group-title="未分类",频道_3221225777
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225777/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225780
+#EXTINF:-1 group-title="未分类",频道_3221225780
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225780/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225783
+#EXTINF:-1 group-title="未分类",频道_3221225783
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225783/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225786
+#EXTINF:-1 group-title="未分类",频道_3221225786
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225786/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225792
+#EXTINF:-1 group-title="未分类",频道_3221225792
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225792/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225793
+#EXTINF:-1 group-title="未分类",频道_3221225793
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225793/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225796
+#EXTINF:-1 group-title="未分类",频道_3221225796
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225796/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225799
+#EXTINF:-1 group-title="未分类",频道_3221225799
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225799/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225802
+#EXTINF:-1 group-title="未分类",频道_3221225802
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225802/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225805
+#EXTINF:-1 group-title="未分类",频道_3221225805
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225805/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225808
+#EXTINF:-1 group-title="未分类",频道_3221225808
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225808/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225811
+#EXTINF:-1 group-title="未分类",频道_3221225811
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225811/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225814
+#EXTINF:-1 group-title="未分类",频道_3221225814
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225814/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225817
+#EXTINF:-1 group-title="未分类",频道_3221225817
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225817/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225820
+#EXTINF:-1 group-title="未分类",频道_3221225820
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225820/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225822
+#EXTINF:-1 group-title="未分类",频道_3221225822
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225822/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225834
+#EXTINF:-1 group-title="未分类",频道_3221225834
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225834/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225837
+#EXTINF:-1 group-title="未分类",频道_3221225837
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225837/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225839
+#EXTINF:-1 group-title="未分类",频道_3221225839
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225839/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225842
+#EXTINF:-1 group-title="未分类",频道_3221225842
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225842/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225848
+#EXTINF:-1 group-title="未分类",频道_3221225848
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225848/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225850
+#EXTINF:-1 group-title="未分类",频道_3221225850
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225850/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225851
+#EXTINF:-1 group-title="未分类",频道_3221225851
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225851/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225853
+#EXTINF:-1 group-title="未分类",频道_3221225853
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225853/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225854
+#EXTINF:-1 group-title="未分类",频道_3221225854
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225854/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225857
+#EXTINF:-1 group-title="未分类",频道_3221225857
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225857/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225860
+#EXTINF:-1 group-title="未分类",频道_3221225860
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225860/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225863
+#EXTINF:-1 group-title="未分类",频道_3221225863
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225863/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225875
+#EXTINF:-1 group-title="未分类",频道_3221225875
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225875/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225878
+#EXTINF:-1 group-title="未分类",频道_3221225878
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225878/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225880
+#EXTINF:-1 group-title="未分类",频道_3221225880
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225880/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225881
+#EXTINF:-1 group-title="未分类",频道_3221225881
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225881/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225893
+#EXTINF:-1 group-title="未分类",频道_3221225893
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225893/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225896
+#EXTINF:-1 group-title="未分类",频道_3221225896
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225896/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225919
+#EXTINF:-1 group-title="未分类",频道_3221225919
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225919/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225942
+#EXTINF:-1 group-title="未分类",频道_3221225942
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225942/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221225973
+#EXTINF:-1 group-title="未分类",频道_3221225973
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225973/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221226019
+#EXTINF:-1 group-title="未分类",频道_3221226019
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226019/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221226278
+#EXTINF:-1 group-title="未分类",频道_3221226278
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226278/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221226324
+#EXTINF:-1 group-title="未分类",频道_3221226324
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226324/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221226331
+#EXTINF:-1 group-title="未分类",频道_3221226331
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226331/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221226377
+#EXTINF:-1 group-title="未分类",频道_3221226377
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226377/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221226388
+#EXTINF:-1 group-title="未分类",频道_3221226388
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226388/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221226390
+#EXTINF:-1 group-title="未分类",频道_3221226390
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226390/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221226397
+#EXTINF:-1 group-title="未分类",频道_3221226397
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226397/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221226462
+#EXTINF:-1 group-title="未分类",频道_3221226462
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226462/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221226722
+#EXTINF:-1 group-title="未分类",频道_3221226722
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226722/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1,频道_3221226725
+#EXTINF:-1 group-title="未分类",频道_3221226725
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226725/index.m3u8?servicetype=1&iashttpsessionid=ott
