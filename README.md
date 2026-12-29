@@ -1,12 +1,13 @@
 # 广西移动 IPTV m3u 自动汇聚
 
-每天 08:00 UTC（北京时间 16:00）由 GitHub Actions 自动执行：
-1. 扫描 `cdnrrs.gx.chinamobile.com` 的频道 ID 范围；
-2. 对每个频道用 ffmpeg 抓取两帧画面；
+本机 NAS 每天 16:00（cron）自动执行完整流程：
+1. 用 `scripts/scan.py` 异步扫描 `3221220000-3221228000` 的频道 ID；
+2. 对尚未命名的频道用 ffmpeg 抓取两帧画面；
 3. 用 RapidOCR 识别左上/右上角台标，自动补充 `channel_names.json` 中缺失的频道名；
-4. 重新生成 `guangxi_mobile_iptv.m3u` 并 push 回仓库。
+4. 重新生成 `guangxi_mobile_iptv.m3u`，提交推送回 GitHub，并同步到本机 8090 服务目录。
 
-推送 `scripts/` 或工作流文件时也会自动触发一次。
+`.github/workflows/update-m3u.yml` 保留用于手动触发或 self-hosted runner
+（GitHub 托管 runner 访问不到广西移动 CDN，无法完成扫描/抓帧）。
 
 ## 文件
 - `guangxi_mobile_iptv.m3u` — 最新直播合集（可直接喂给 VLC / Kodi / IPTV 播放器）
@@ -31,8 +32,16 @@ python3 scripts/gen_m3u.py ok_ids.txt channel_names.json guangxi_mobile_iptv.m3u
 
 OCR 临时产物 `ocr_raw.json`、`ocr_raw_report.json` 会作为工作流 artifact 上传，方便排查识别结果。
 
-## 拉取到本地（飞牛 OS / fnOS）
+## 本机自动更新与拉取（飞牛 OS / fnOS）
 本机仓库 `/vol1/1000/github/guangxi-iptv-m3u` 已配置 SSH key。
+
+完整更新流程（扫描→抓帧→OCR→生成→推送→同步 8090）：
+```
+0 16 * * * /vol1/1000/github/iptv/update_from_local.sh >/dev/null 2>&1
+```
+日志在 `iptv/update_local.log`；抓帧/OCR 只处理 `channel_names.json` 里还没有的频道。
+
+另外仍保留每 8 小时的远端 commit 检查同步（兼容外部改动）：
 已在本机 crontab 安装定时任务，每 8 小时检查一次远端 commit 是否有变化（北京时间 00:30 / 08:30 / 16:30）：
 ```
 30 */8 * * * /vol1/1000/github/iptv/sync_from_github.sh >/dev/null 2>&1

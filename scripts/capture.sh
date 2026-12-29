@@ -27,7 +27,8 @@ grab() {
     "$OUT_DIR/${id}_%d.jpg" >/dev/null 2>&1
   [ -s "$OUT_DIR/${id}_1.jpg" ] || echo "$id failed"
 }
-export -f grab OUT_DIR BASE Q
+export -f grab
+export OUT_DIR BASE Q
 
 grep -v '^[[:space:]]*$' "$IDS_FILE" | sort -u \
   | xargs -P "$PARALLEL" -I{} bash -c 'grab "$1"' _ {}

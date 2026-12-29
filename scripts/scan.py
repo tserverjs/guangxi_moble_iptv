@@ -32,15 +32,23 @@ async def main(lo, hi, out, conc=128):
         sem = asyncio.Semaphore(conc)
         found = []
 
+        errors = []
+
         async def one(i):
             async with sem:
                 url = f"{BASE}/{i}/index.m3u8{Q}"
-                try:
-                    async with ses.get(url, allow_redirects=True) as r:
-                        if r.status == 200:
-                            found.append(i)
-                except Exception:
-                    pass
+                for attempt in range(3):
+                    try:
+                        async with ses.get(url, allow_redirects=True) as r:
+                            if r.status == 200:
+                                found.append(i)
+                                return
+                            if r.status in (403, 404, 410):
+                                return
+                    except Exception:
+                        pass
+                    await asyncio.sleep(0.3 * (attempt + 1))
+                errors.append(i)
 
         await asyncio.gather(*(one(i) for i in range(lo, hi + 1)))
 
@@ -48,7 +56,9 @@ async def main(lo, hi, out, conc=128):
     with open(out, "w") as f:
         for i in found:
             f.write(f"{i}\n")
-    print(f"scanned {lo}..{hi} -> {len(found)} valid ids", flush=True)
+    print(f"scanned {lo}..{hi} -> {len(found)} valid ids, {len(errors)} unknown/errors", flush=True)
+    if errors:
+        open(out + ".errors", "w").write("\n".join(map(str, sorted(errors))) + "\n")
     return 0
 
 
