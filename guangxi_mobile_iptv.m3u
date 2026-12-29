@@ -161,6 +161,10 @@ http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226393/index.m3u8?service
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225678/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="卫视",吉林卫视
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226389/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",东方卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225718/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="卫视",东方卫视
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226377/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="卫视",江苏卫视
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225722/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="卫视",江苏卫视
@@ -323,17 +327,17 @@ http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225699/index.m3u8?service
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225702/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="地方频道",广东珠江
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225717/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1 group-title="地方频道",卡酷少儿
+#EXTINF:-1 group-title="地方频道",北京少儿
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225730/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="地方频道",优漫卡通
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225791/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="地方频道",嘉佳卡通
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225797/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1 group-title="地方频道",纪实科教
+#EXTINF:-1 group-title="地方频道",北京纪实科教
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225995/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="地方频道",广西都市
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226335/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1 group-title="地方频道",广西综艺体育
+#EXTINF:-1 group-title="地方频道",广西影视
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226336/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="地方频道",南宁影视娱乐
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226337/index.m3u8?servicetype=1&iashttpsessionid=ott
@@ -379,7 +383,7 @@ http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226406/index.m3u8?service
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226407/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="地方频道",广西综艺旅游
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226409/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1 group-title="地方频道",纪实科教
+#EXTINF:-1 group-title="地方频道",北京纪实科教
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226410/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="地方频道",广西乐思购
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226420/index.m3u8?servicetype=1&iashttpsessionid=ott
@@ -391,7 +395,7 @@ http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226428/index.m3u8?service
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226431/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="地方频道",科教
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226434/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1 group-title="地方频道",卡酷少儿
+#EXTINF:-1 group-title="地方频道",北京少儿
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226440/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="地方频道",教育生活
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226444/index.m3u8?servicetype=1&iashttpsessionid=ott
@@ -435,8 +439,6 @@ http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225687/index.m3u8?service
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225707/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="未分类",频道_3221225708
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225708/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1 group-title="未分类",频道_3221225718
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225718/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="未分类",频道_3221225719
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225719/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="未分类",频道_3221225734
@@ -531,8 +533,6 @@ http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226278/index.m3u8?service
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226324/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="未分类",频道_3221226331
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226331/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1 group-title="未分类",频道_3221226377
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226377/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="未分类",频道_3221226388
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226388/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="未分类",频道_3221226390
