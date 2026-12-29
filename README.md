@@ -31,11 +31,14 @@ python3 scripts/gen_m3u.py ok_ids.txt channel_names.json guangxi_mobile_iptv.m3u
 OCR 临时产物 `ocr_raw.json`、`ocr_raw_report.json` 会作为工作流 artifact 上传，方便排查识别结果。
 
 ## 拉取到本地（飞牛 OS / fnOS）
-本机仓库 `/vol1/1000/github/guangxi-iptv-m3u` 已配置 SSH key，工作流跑完后执行：
-```bash
-bash /vol1/1000/github/iptv/sync_from_github.sh
+本机仓库 `/vol1/1000/github/guangxi-iptv-m3u` 已配置 SSH key。
+已在本机 crontab 安装定时任务，每 5 分钟自动执行一次：
 ```
-该脚本会 `git pull` 最新 m3u 并复制到 `/vol1/1000/github/iptv/guangxi_mobile_iptv.m3u`。
+*/5 * * * * /vol1/1000/github/iptv/sync_from_github.sh >/dev/null 2>&1
+```
+脚本会 `git pull` 最新 m3u，仅当文件有变化时复制到
+`/vol1/1000/github/iptv/guangxi_mobile_iptv.m3u`，日志在 `iptv/sync_from_github.log`。
+也可以手动执行 `bash /vol1/1000/github/iptv/sync_from_github.sh`。
 本机 8090 静态服务（`serve_8090.py`）每次请求都会读取最新文件，无需重启：
 `http://192.168.1.254:8090/guangxi_mobile_iptv.m3u`
 
