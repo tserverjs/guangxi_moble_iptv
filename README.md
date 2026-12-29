@@ -16,7 +16,7 @@
 - `scripts/scan.sh` — 旧的 bash 扫描脚本（可留作手动小范围探测）
 - `scripts/capture.sh` — 抓取每个频道的两帧画面
 - `scripts/ocr_channels.py` — OCR 识别台标、更新 `channel_names.json`
-- `scripts/gen_m3u.py` — 根据 ID 列表和名称映射生成 m3u：通过 `group-title` 分为 央视 / 卫视 / 地方频道 / 其他频道 / 未分类，并按 央视(1~17，5+ 紧跟 5) → 卫视(常规顺序) → 地方 → 其他 → 未分类 排序
+- `scripts/gen_m3u.py` — 根据 ID 列表和名称映射生成 m3u：通过 `group-title` 分为 央视 / 卫视 / 地方频道 / 其他频道 / 未分类，并按 央视(1~17，5+ 紧跟 5) → 卫视(常规顺序) → 地方 → 其他 → 未分类 排序；同一频道保留多路源，但完全相同的 m3u8 地址会去重
 - `.github/workflows/update-m3u.yml` — 定时/手动/推送触发的 Actions 工作流
 
 ## 手动触发

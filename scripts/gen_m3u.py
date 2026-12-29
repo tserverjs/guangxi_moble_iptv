@@ -92,12 +92,21 @@ def main():
         nm = names.get(s) or f"频道_{s}"
         items.append((s, nm))
     items.sort(key=sort_key)
+    # 保留同一频道的多路源，但去掉完全相同的 m3u8 地址
+    channels, seen_urls = [], set()
+    for s, nm in items:
+        url = f"{BASE}/{s}/index.m3u8{Q}"
+        if url in seen_urls:
+            continue
+        seen_urls.add(url)
+        channels.append((s, nm, url))
     with open(out_file, "w") as f:
         f.write("#EXTM3U\n")
-        for s, nm in items:
+        for s, nm, url in channels:
             f.write(f'#EXTINF:-1 group-title="{group_of(nm)}",{nm}\n')
-            f.write(f"{BASE}/{s}/index.m3u8{Q}\n")
-    print(f"wrote {out_file} with {len(items)} channels", file=sys.stderr)
+            f.write(f"{url}\n")
+    print(f"wrote {out_file} with {len(channels)} channels "
+          f"({len(items) - len(channels)} duplicate urls skipped)", file=sys.stderr)
 
 
 if __name__ == "__main__":
