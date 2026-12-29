@@ -32,9 +32,9 @@ OCR 临时产物 `ocr_raw.json`、`ocr_raw_report.json` 会作为工作流 artif
 
 ## 拉取到本地（飞牛 OS / fnOS）
 本机仓库 `/vol1/1000/github/guangxi-iptv-m3u` 已配置 SSH key。
-已在本机 crontab 安装定时任务，每 10 分钟检查一次远端 commit 是否有变化：
+已在本机 crontab 安装定时任务，每 8 小时检查一次远端 commit 是否有变化（北京时间 00:30 / 08:30 / 16:30）：
 ```
-*/10 * * * * /vol1/1000/github/iptv/sync_from_github.sh >/dev/null 2>&1
+30 */8 * * * /vol1/1000/github/iptv/sync_from_github.sh >/dev/null 2>&1
 ```
 脚本先用 `git ls-remote` 检查远端 `main` 的 commit SHA：没变化就直接退出；
 只有 commit 变化才 `git pull`，且 m3u 内容有变化时复制到
