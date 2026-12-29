@@ -1,0 +1,7 @@
+# 本地抓帧 / OCR 中间产物
+frames/
+ocr_raw*.json
+ok_ids.new
+
+__pycache__/
+*.pyc

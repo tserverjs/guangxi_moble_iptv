@@ -1,23 +1,42 @@
 # 广西移动 IPTV m3u 自动汇聚
 
-每天 08:00 UTC（北京时间 16:00）由 GitHub Actions 自动扫描
-`cdnrrs.gx.chinamobile.com` 的频道 ID 范围，重新生成 `guangxi_mobile_iptv.m3u` 并 push 回仓库。
+每天 08:00 UTC（北京时间 16:00）由 GitHub Actions 自动执行：
+1. 扫描 `cdnrrs.gx.chinamobile.com` 的频道 ID 范围；
+2. 对每个频道用 ffmpeg 抓取两帧画面；
+3. 用 RapidOCR 识别左上/右上角台标，自动补充 `channel_names.json` 中缺失的频道名；
+4. 重新生成 `guangxi_mobile_iptv.m3u` 并 push 回仓库。
+
+推送 `scripts/` 或工作流文件时也会自动触发一次。
 
 ## 文件
 - `guangxi_mobile_iptv.m3u` — 最新直播合集（可直接喂给 VLC / Kodi / IPTV 播放器）
 - `ok_ids.txt` — 当前有效的频道 ID 列表
-- `channel_names.json` — 已知频道 ID -> 名称 映射（手动维护，未识别的以 `频道_<ID>` 命名）
-- `.github/workflows/update-m3u.yml` — 定时工作流
+- `channel_names.json` — 频道 ID -> 名称 映射（人工维护的条目不会被 OCR 覆盖；未识别的以 `频道_<ID>` 命名）
+- `scripts/scan.sh` — 扫描有效频道 ID
+- `scripts/capture.sh` — 抓取每个频道的两帧画面
+- `scripts/ocr_channels.py` — OCR 识别台标、更新 `channel_names.json`
+- `scripts/gen_m3u.py` — 根据 ID 列表和名称映射生成 m3u
+- `.github/workflows/update-m3u.yml` — 定时/手动/推送触发的 Actions 工作流
 
 ## 手动触发
 仓库 Actions 页面点 "Run workflow"，或本地：
 ```bash
 bash scripts/scan.sh 3221225600 3221227000 ok_ids.txt
+bash scripts/capture.sh ok_ids.txt /tmp/frames 8
+python3 scripts/ocr_channels.py --ids ok_ids.txt --frames /tmp/frames \
+  --names channel_names.json --raw ocr_raw.json --workers 4
 python3 scripts/gen_m3u.py ok_ids.txt channel_names.json guangxi_mobile_iptv.m3u
 ```
 
-## 局域网服务（飞牛 OS / fnOS）
-本机已起 8090 静态服务，访问：
+OCR 临时产物 `ocr_raw.json`、`ocr_raw_report.json` 会作为工作流 artifact 上传，方便排查识别结果。
+
+## 拉取到本地（飞牛 OS / fnOS）
+本机仓库 `/vol1/1000/github/guangxi-iptv-m3u` 已配置 SSH key，工作流跑完后执行：
+```bash
+bash /vol1/1000/github/iptv/sync_from_github.sh
+```
+该脚本会 `git pull` 最新 m3u 并复制到 `/vol1/1000/github/iptv/guangxi_mobile_iptv.m3u`。
+本机 8090 静态服务（`serve_8090.py`）每次请求都会读取最新文件，无需重启：
 `http://192.168.1.254:8090/guangxi_mobile_iptv.m3u`
 
 ## 用 nginx 反代到 5666 路径（可选，需 root）
@@ -32,3 +51,4 @@ location = /guangxi_mobile_iptv.m3u {
 生效后访问 `http://192.168.1.254:5666/guangxi_mobile_iptv.m3u` 即可。
 
 > 注意：直播源是广西移动 CDN，仅内网/该地区可播；m3u 列表本身可正常下载。
+> 如果 GitHub Actions 运行环境访问不到该 CDN，工作流会保留旧的 `ok_ids.txt` 并跳过抓帧，不影响已有列表。

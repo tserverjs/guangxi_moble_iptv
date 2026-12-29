@@ -5,6 +5,12 @@ on:
     # 每天 08:00 UTC = 北京时间 16:00
     - cron: "0 8 * * *"
   workflow_dispatch:
+  # 推送脚本/工作流时立即跑一次（自动提交只改产出文件，不会循环触发）
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/**"
 
 permissions:
   contents: write
@@ -12,11 +18,44 @@ permissions:
 jobs:
   scan-and-generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
-      - name: Scan channel IDs
-        run: bash scripts/scan.sh 3221225600 3221227000 ok_ids.txt
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg and OCR dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libgl1 libglib2.0-0
+          python3 -m pip install --upgrade pip
+          pip install rapidocr_onnxruntime onnxruntime
+
+      - name: Scan channel IDs (keep previous list if scan fails)
+        run: |
+          bash scripts/scan.sh 3221225600 3221227000 ok_ids.new
+          if [ "$(wc -l < ok_ids.new)" -ge 20 ]; then
+            mv ok_ids.new ok_ids.txt
+            echo "scan ok: $(wc -l < ok_ids.txt) ids"
+          else
+            echo "::warning::scan got $(wc -l < ok_ids.new) ids, keep previous ok_ids.txt"
+            rm -f ok_ids.new
+          fi
+
+      - name: Capture frames
+        run: bash scripts/capture.sh ok_ids.txt "$RUNNER_TEMP/frames" 12
+
+      - name: OCR channel names
+        run: |
+          python3 scripts/ocr_channels.py \
+            --ids ok_ids.txt \
+            --frames "$RUNNER_TEMP/frames" \
+            --names channel_names.json \
+            --raw ocr_raw.json \
+            --workers 4
 
       - name: Generate m3u
         run: python3 scripts/gen_m3u.py ok_ids.txt channel_names.json guangxi_mobile_iptv.m3u
@@ -25,26 +64,26 @@ jobs:
         run: |
           echo "channels: $(wc -l < ok_ids.txt)"
           head -6 guangxi_mobile_iptv.m3u
+          python3 -c "import json; d=json.load(open('channel_names.json')); print('named channels:', len(d))"
+
+      - name: Upload OCR artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocr-result
+          path: |
+            ocr_raw.json
+            ocr_raw_report.json
+            guangxi_mobile_iptv.m3u
+          if-no-files-found: warn
 
       - name: Commit & push changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ok_ids.txt guangxi_mobile_iptv.m3u
+          git add ok_ids.txt channel_names.json guangxi_mobile_iptv.m3u
           if git diff --staged --quiet; then
             echo "no changes, skipping commit"
           else
             git commit -m "auto: refresh guangxi iptv m3u ($(date -u +%F))"
             git push
           fi
-
-      - name: Publish m3u as release asset (optional)
-        run: |
-          # 可选：把最新 m3u 作为 release 附件，方便外网下载
-          VER="v$(date -u +%Y%m%d)"
-          gh release delete "$VER" --force >/dev/null 2>&1 || true
-          gh release create "$VER" guangxi_mobile_iptv.m3u \
-            --title "Guangxi mobile IPTV m3u $(date -u +%F)" \
-            --latest=false || true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
