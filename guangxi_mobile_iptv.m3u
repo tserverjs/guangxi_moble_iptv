@@ -119,6 +119,8 @@ http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221226689/index.m3u8?service
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225707/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="央视",CGTN
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225816/index.m3u8?servicetype=1&iashttpsessionid=ott
+#EXTINF:-1 group-title="央视",CGTN
+http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225822/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="央视",CGTN俄语
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225825/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="央视",CGTN西班牙语
@@ -501,8 +503,6 @@ http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225814/index.m3u8?service
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225817/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="未分类",频道_3221225820
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225820/index.m3u8?servicetype=1&iashttpsessionid=ott
-#EXTINF:-1 group-title="未分类",频道_3221225822
-http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225822/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="未分类",频道_3221225834
 http://cdnrrs.gx.chinamobile.com/pltv/77777777/224/3221225834/index.m3u8?servicetype=1&iashttpsessionid=ott
 #EXTINF:-1 group-title="未分类",频道_3221225837
